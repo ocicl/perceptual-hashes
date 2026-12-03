@@ -4,7 +4,7 @@ Perceptual image hashing for Common Lisp
 
 |---------+----------------------------------------------------------|
 | source  | git:https://github.com/shamazmazum/perceptual-hashes.git |
-| commit  | d485d33                                                  |
+| commit  | 6d0d479                                                  |
 | systems | perceptual-hashes                                        |
 |---------+----------------------------------------------------------|
  
